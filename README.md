@@ -7,7 +7,7 @@ An end-to-end Machine Learning system that predicts defect-prone software module
 ## 🚀 Live Demo
 
 🔗 **Try the App Here:**
-*(Paste your Streamlit deployment link here)*
+https://software-defect-prediction-3wfps53hw9rdlmv4rt8kpj.streamlit.app/
 
 ---
 
